@@ -260,9 +260,27 @@ p { margin: 0 0 1rem; max-width: 68ch; }
 
 .accroche { font-size: 1.3rem; font-weight: 600; }
 
-.pratique, .principes { padding-left: 1.4rem; margin: 0 0 1.5rem; }
-.pratique li, .principes li { margin-bottom: 0.5rem; max-width: 64ch; }
-.pratique li::marker, .principes li::marker { color: var(--or); }
+/* Puces dessinées (et non écrites) : VoiceOver ne les lit plus une par une. */
+.pratique, .principes { list-style: none; padding-left: 0; margin: 0 0 1.5rem; }
+.pratique li, .principes li {
+  position: relative;
+  padding-left: 1.4rem;
+  margin-bottom: 0.5rem;
+  max-width: 64ch;
+}
+.pratique li::before, .principes li::before {
+  content: "";
+  position: absolute;
+  left: 0.2rem;
+  top: 0.55em;
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  background: var(--or);
+}
+@media (forced-colors: active) {
+  .pratique li::before, .principes li::before { background: CanvasText; }
+}
 
 .avancement {
   display: inline-block;
