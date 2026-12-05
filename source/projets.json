@@ -1,0 +1,103 @@
+{
+  "_mode_emploi": [
+    "Fichier de données du site HUBEN. Modifier seulement ce fichier : le site se reconstruit tout seul sur GitHub.",
+    "avancement : un nombre entier en pourcentage, écrit entre guillemets, par exemple \"20\".",
+    "precision : texte facultatif affiché après l'avancement (laisser \"\" sinon).",
+    "nouveautes : la plus récente en premier ; date au format AAAA-MM-JJ ; elles alimentent le flux RSS.",
+    "sortie (créations) : date de sortie AAAA-MM-JJ ; l'accueil affiche les deux plus récentes.",
+    "Les mots anglais sont entourés de <span lang=\"en\">…</span> pour la prononciation par NVDA et VoiceOver."
+  ],
+  "nouveautes": [
+    {
+      "date": "2026-12-03",
+      "titre": "Nouveau projet : Les Tontons Joueurs",
+      "texte": "Cartes, dés et mauvaise foi : plus de trente jeux de dés, de cartes, de lettres et de plateau, à jouer au clavier avec NVDA. Avancement : 15 %.",
+      "lien": "projets.html#tontons"
+    },
+    {
+      "date": "2026-11-22",
+      "titre": "Dactylo Quest 1.0 est disponible",
+      "texte": "Le jeu d'aventure pour apprendre à taper au clavier sans regarder ses mains est téléchargeable gratuitement.",
+      "lien": "creations.html#dactyloquest"
+    },
+    {
+      "date": "2026-11-21",
+      "titre": "Rigged : avancement à 17 %",
+      "texte": "Le jeu de combat entièrement jouable à l'oreille avance : 17 % du projet est réalisé.",
+      "lien": "projets.html#rigged"
+    },
+    {
+      "date": "2026-11-20",
+      "titre": "ReadFillSign : le projet est lancé",
+      "texte": "Lire, remplir et signer ses documents en toute autonomie : la première version est en préparation.",
+      "lien": "projets.html#readfillsign"
+    }
+  ],
+  "creations": [
+    {
+      "id": "dactyloquest",
+      "titre": "Dactylo Quest",
+      "image": "dactyloquest.webp",
+      "accroche": "Tes dix doigts contre la Tempête.",
+      "description": [
+        "Une Grande Tempête a dispersé les lettres du royaume de Clavia. Pour les ramener, tu n'as qu'une arme : tes dix doigts.",
+        "Dactylo Quest est un jeu d'aventure qui t'apprend à taper au clavier sans regarder tes mains. Tu traverses 11 mondes et 64 niveaux : des touches essentielles jusqu'aux symboles de la programmation, en passant par les accents et la grande dictée. Au bout de chaque monde, un gardien t'attend.",
+        "Gagne des étoiles, du bronze jusqu'au céleste. Affronte tes amis dans la course, le défi combo ou la mort subite, sur le même ordinateur ou en ligne. Et rebâtis Clavia pièce par pièce, avec ses mini-jeux et ses secrets cachés.",
+        "Conçu pour les personnes aveugles et malvoyantes, entièrement jouable au clavier et commenté par NVDA. Les voyants y trouveront aussi leur compte."
+      ],
+      "pratique": [
+        "Windows 10 ou 11",
+        "Conçu et testé avec NVDA",
+        "Clavier AZERTY français",
+        "Sans installation : on copie le fichier DactyloQuest.exe où l'on veut, puis on le lance",
+        "Internet facultatif : seulement pour les parties en ligne et le tableau des scores mondial"
+      ],
+      "sortie": "2026-11-22",
+      "depot": "dactyloquest",
+      "fichier": "DactyloQuest.exe"
+    }
+  ],
+  "projets": [
+    {
+      "id": "rigged",
+      "titre": "<span lang=\"en\">Rigged</span> : la banque gagne toujours",
+      "titre_court": "<span lang=\"en\">Rigged</span>",
+      "image": "rigged.webp",
+      "accroche": "À Babel, tout est truqué : les combats, l'élection, la vie. Et c'est dans le noir qu'on apprend à écouter.",
+      "description": [
+        "<span lang=\"en\">Rigged</span> est un jeu de combat entièrement jouable à l'oreille. Des duels en un contre un façon <span lang=\"en\">Street Fighter</span>, des bagarres de rue façon <span lang=\"en\">Streets of Rage</span>, et un mode Histoire en trois actes où tes choix décident du sort de la ville.",
+        "Incarne Dragon, le combattant qui a refusé de perdre, puis Harriet, qui a trahi son camp pour le sauver. Guidé par Cassius, ancien champion aveugle, apprends la concentration : d'une touche, le vacarme de Babel s'étouffe, et seuls les sons qui comptent restent nets.",
+        "Une satire noire et drôle, 19 combattants, des dialogues qui claquent. Pour adultes et grands adolescents."
+      ],
+      "avancement": "17",
+      "precision": ""
+    },
+    {
+      "id": "readfillsign",
+      "titre": "<span lang=\"en\">ReadFillSign</span>",
+      "titre_court": "<span lang=\"en\">ReadFillSign</span>",
+      "image": "readfillsign.webp",
+      "accroche": "Pas magique, accessible !",
+      "description": [
+        "Un PDF de la mairie, un formulaire scanné, un document mal construit : avec <span lang=\"en\">ReadFillSign</span>, tu les lis, tu les remplis et tu les signes toi-même, en toute autonomie.",
+        "Conçu pour et avec les personnes aveugles et malvoyantes, <span lang=\"en\">ReadFillSign</span> lit les PDF, les fichiers Word, les livres EPUB et même les documents scannés. Il repère les champs d'un formulaire et te les présente en liste, place ta signature à partir d'une simple photo, et peut résumer un document ou répondre à tes questions grâce à une intelligence artificielle qui reste sur ton ordinateur.",
+        "Pour Windows, avec NVDA, au clavier ou à la souris. Libre, gratuit pour toujours, et respectueux de ta vie privée : aucun document ne quitte ton ordinateur."
+      ],
+      "avancement": "5",
+      "precision": "première version « Lire » : 12&nbsp;%"
+    },
+    {
+      "id": "tontons",
+      "titre": "Les Tontons Joueurs",
+      "titre_court": "Les Tontons Joueurs",
+      "image": "tontons.webp",
+      "accroche": "Cartes, dés et mauvaise foi : la mallette de jeux des Tontons.",
+      "description": [
+        "Dans l'arrière-salle de Chez Paulette, trois vieux briscards vous attendent autour du tapis vert : Gus la Rogne, Riton la Flambe et Léon la Manche. Ils ont tous les jeux de votre enfance dans leur mallette, et une réplique bien sentie pour chaque coup.",
+        "Les Tontons Joueurs rassemble plus de trente jeux de dés, de cartes, de lettres et de plateau, du Yams aux échecs en passant par la belote et les mots croisés. Chaque jeu s'apprend avec une partie guidée, et se joue entièrement au clavier avec NVDA, ou à l'écran pour les voyants."
+      ],
+      "avancement": "15",
+      "precision": ""
+    }
+  ]
+}
