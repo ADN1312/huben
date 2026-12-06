@@ -72,7 +72,7 @@
   if (bascule) {
     const majBouton = () => {
       bascule.setAttribute("aria-pressed", actifs ? "true" : "false");
-      bascule.querySelector(".etat-sons").textContent = actifs ? "activés" : "coupés";
+      bascule.querySelector(".etat-sons").textContent = document.documentElement.lang === "en" ? (actifs ? "on" : "off") : (actifs ? "activés" : "coupés");
     };
     majBouton();
     bascule.hidden = false;

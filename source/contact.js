@@ -9,6 +9,7 @@
   Envoi par EmailJS. Sans JavaScript, un message explique qu'il faut l'activer.
 */
 {
+  const tr = (fr, en) => (document.documentElement.lang === "en" ? en : fr);
   const formulaire = document.getElementById("formulaire");
   const zone = document.getElementById("zone-formulaire");
   const boiteErreurs = document.getElementById("erreurs");
@@ -17,16 +18,24 @@
   let envoiEnCours = false;
   const son = (nom) => window.HUBEN_SONS && window.HUBEN_SONS.jouer(nom);
 
+  // Lien « Signaler un problème avec ce jeu » : contact.html?sujet=Nom du jeu
+  // Le message commence alors par le nom du jeu, prêt à être complété.
+  const sujet = new URLSearchParams(location.search).get("sujet");
+  if (sujet) {
+    const champMessage = document.getElementById("message");
+    champMessage.value = tr("Signalement – " + sujet + "\n\n", "Report – " + sujet + "\n\n");
+  }
+
   const regles = [
-    { id: "nom", libelle: "Nom ou structure",
+    { id: "nom", libelle: tr("Nom ou structure", "Name or organisation"),
       verifier: (v) => v.trim() !== "",
-      message: "Indiquez votre nom ou celui de votre structure." },
-    { id: "email", libelle: "Adresse e-mail",
+      message: tr("Indiquez votre nom ou celui de votre structure.", "Enter your name or your organisation's name.") },
+    { id: "email", libelle: tr("Adresse e-mail", "Email address"),
       verifier: (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()),
-      message: "Indiquez une adresse e-mail valide, par exemple nom@exemple.fr." },
-    { id: "message", libelle: "Message",
+      message: tr("Indiquez une adresse e-mail valide, par exemple nom@exemple.fr.", "Enter a valid email address, for example name@example.com.") },
+    { id: "message", libelle: tr("Message", "Message"),
       verifier: (v) => v.trim() !== "",
-      message: "Écrivez votre message." },
+      message: tr("Écrivez votre message.", "Write your message.") },
   ];
 
   function marquer(regle, valide) {
@@ -75,10 +84,10 @@
 
     if (fautes.length > 0) {
       const titre = fautes.length === 1
-        ? "Le formulaire contient 1 erreur :"
-        : `Le formulaire contient ${fautes.length} erreurs :`;
+        ? tr("Le formulaire contient 1 erreur :", "The form contains 1 error:")
+        : tr(`Le formulaire contient ${fautes.length} erreurs :`, `The form contains ${fautes.length} errors:`);
       const liste = fautes
-        .map((r) => `<li><a href="#${r.id}">${r.libelle} : ${r.message}</a></li>`)
+        .map((r) => `<li><a href="#${r.id}">${r.libelle}${tr(" : ", ": ")}${r.message}</a></li>`)
         .join("");
       afficherBoite(`<p><strong>${titre}</strong></p><ul>${liste}</ul>`);
       etat.textContent = "";
@@ -99,13 +108,13 @@
 
     const { service, modele, cle } = formulaire.dataset;
     if (!service || !modele || !cle) {
-      echec("Le formulaire n'est pas encore activé. Merci de réessayer un peu plus tard.");
+      echec(tr("Le formulaire n'est pas encore activé. Merci de réessayer un peu plus tard.", "The form is not active yet. Please try again a little later."));
       return;
     }
 
     envoiEnCours = true;
     bouton.setAttribute("aria-disabled", "true");
-    etat.textContent = "Envoi en cours…";
+    etat.textContent = tr("Envoi en cours…", "Sending…");
     son("envoi");
 
     try {
@@ -120,18 +129,18 @@
           template_params: {
             name: formulaire.elements.name.value.trim(),
             email: formulaire.elements.email.value.trim(),
-            profil: formulaire.elements.profil.value || "Non précisé",
-            message: formulaire.elements.message.value.trim(),
+            profil: formulaire.elements.profil.value || tr("Non précisé", "Not specified"),
+            message: (document.documentElement.lang === "en" ? "[EN] " : "") + formulaire.elements.message.value.trim(),
           },
         }),
       });
       if (reponse.ok) {
         confirmer();
       } else {
-        echec("Le message n'a pas pu être envoyé. Merci de réessayer dans quelques instants.");
+        echec(tr("Le message n'a pas pu être envoyé. Merci de réessayer dans quelques instants.", "The message could not be sent. Please try again in a moment."));
       }
     } catch {
-      echec("Le message n'a pas pu être envoyé. Vérifiez votre connexion à Internet, puis réessayez.");
+      echec(tr("Le message n'a pas pu être envoyé. Vérifiez votre connexion à Internet, puis réessayez.", "The message could not be sent. Check your Internet connection, then try again."));
     } finally {
       envoiEnCours = false;
       bouton.removeAttribute("aria-disabled");
@@ -148,9 +157,12 @@
   function confirmer() {
     son("succes");
     zone.innerHTML =
-      '<h3 id="confirmation" tabindex="-1">Message envoyé. Merci !</h3>' +
-      "<p>Votre message a bien été transmis. Une réponse vous sera adressée " +
-      "à l'adresse e-mail que vous avez indiquée.</p>";
+      tr('<h3 id="confirmation" tabindex="-1">Message envoyé. Merci !</h3>' +
+         "<p>Votre message a bien été transmis. Une réponse vous sera adressée " +
+         "à l'adresse e-mail que vous avez indiquée.</p>",
+         '<h3 id="confirmation" tabindex="-1">Message sent. Thank you!</h3>' +
+         "<p>Your message has been delivered. A reply will be sent " +
+         "to the email address you provided.</p>");
     document.getElementById("confirmation").focus();
   }
 }

@@ -1,36 +1,46 @@
 {
   "_mode_emploi": [
     "Fichier de données du site HUBEN. Modifier seulement ce fichier : le site se reconstruit tout seul sur GitHub.",
+    "Chaque texte existe en français (champ normal) et en anglais (même nom suivi de _en). Sans version anglaise, le texte français est repris.",
     "avancement : un nombre entier en pourcentage, écrit entre guillemets, par exemple \"20\".",
-    "precision : texte facultatif affiché après l'avancement (laisser \"\" sinon).",
-    "nouveautes : la plus récente en premier ; date au format AAAA-MM-JJ ; elles alimentent le flux RSS.",
+    "precision / precision_en : texte facultatif affiché après l'avancement (laisser \"\" sinon).",
+    "nouveautes : la plus récente en premier ; date au format AAAA-MM-JJ ; elles alimentent les flux RSS français et anglais.",
     "sortie (créations) : date de sortie AAAA-MM-JJ ; l'accueil affiche les deux plus récentes.",
-    "Les mots anglais sont entourés de <span lang=\"en\">…</span> pour la prononciation par NVDA et VoiceOver."
+    "Sur les pages françaises, les mots anglais sont entourés de <span lang=\"en\">…</span> ; sur les pages anglaises, les noms français de <span lang=\"fr\">…</span>.",
+    "francais_seulement : true si le jeu n'existe qu'en français (la version anglaise du site le signale)."
   ],
   "nouveautes": [
     {
       "date": "2026-12-03",
       "titre": "Nouveau projet : Les Tontons Joueurs",
       "texte": "Cartes, dés et mauvaise foi : plus de trente jeux de dés, de cartes, de lettres et de plateau, à jouer au clavier avec NVDA. Avancement : 15 %.",
-      "lien": "projets.html#tontons"
+      "lien": "projets.html#tontons",
+      "titre_en": "New project: <span lang=\"fr\">Les Tontons Joueurs</span>",
+      "texte_en": "Cards, dice and bad faith: more than thirty dice, card, word and board games, to play with the keyboard and NVDA. Progress: 15%."
     },
     {
       "date": "2026-11-22",
       "titre": "Dactylo Quest 1.0 est disponible",
       "texte": "Le jeu d'aventure pour apprendre à taper au clavier sans regarder ses mains est téléchargeable gratuitement.",
-      "lien": "creations.html#dactyloquest"
+      "lien": "creations.html#dactyloquest",
+      "titre_en": "Dactylo Quest 1.0 is available",
+      "texte_en": "The adventure game that teaches you to type without looking at your hands is free to download."
     },
     {
       "date": "2026-11-21",
       "titre": "Rigged : avancement à 17 %",
       "texte": "Le jeu de combat entièrement jouable à l'oreille avance : 17 % du projet est réalisé.",
-      "lien": "projets.html#rigged"
+      "lien": "projets.html#rigged",
+      "titre_en": "Rigged: 17% complete",
+      "texte_en": "The fighting game fully playable by ear is moving forward: 17% of the project is done."
     },
     {
       "date": "2026-11-20",
       "titre": "ReadFillSign : le projet est lancé",
       "texte": "Lire, remplir et signer ses documents en toute autonomie : la première version est en préparation.",
-      "lien": "projets.html#readfillsign"
+      "lien": "projets.html#readfillsign",
+      "titre_en": "ReadFillSign: the project has started",
+      "texte_en": "Read, fill in and sign your documents independently: the first version is in preparation."
     }
   ],
   "creations": [
@@ -54,7 +64,22 @@
       ],
       "sortie": "2026-11-22",
       "depot": "dactyloquest",
-      "fichier": "DactyloQuest.exe"
+      "fichier": "DactyloQuest.exe",
+      "accroche_en": "Your ten fingers against the Storm.",
+      "description_en": [
+        "A Great Storm has scattered the letters of the kingdom of Clavia. To bring them back, you have only one weapon: your ten fingers.",
+        "Dactylo Quest is an adventure game that teaches you to type without looking at your hands. You travel through 11 worlds and 64 levels: from the essential keys to programming symbols, by way of accents and the great dictation. At the end of each world, a guardian awaits you.",
+        "Earn stars, from bronze to celestial. Challenge your friends in the race, the combo challenge or sudden death, on the same computer or online. And rebuild Clavia piece by piece, with its mini-games and hidden secrets.",
+        "Designed for blind and visually impaired people, fully playable with the keyboard and narrated by NVDA. Sighted players will enjoy it too."
+      ],
+      "pratique_en": [
+        "Windows 10 or 11",
+        "Designed and tested with NVDA",
+        "French AZERTY keyboard",
+        "No installation: copy the DactyloQuest.exe file wherever you like, then run it",
+        "Internet optional: only for online games and the worldwide leaderboard"
+      ],
+      "francais_seulement": true
     }
   ],
   "projets": [
@@ -70,7 +95,17 @@
         "Une satire noire et drôle, 19 combattants, des dialogues qui claquent. Pour adultes et grands adolescents."
       ],
       "avancement": "17",
-      "precision": ""
+      "precision": "",
+      "titre_en": "Rigged: The House Always Wins",
+      "titre_court_en": "Rigged",
+      "accroche_en": "In Babel, everything is rigged: the fights, the election, life itself. And it is in the dark that you learn to listen.",
+      "description_en": [
+        "Rigged is a fighting game fully playable by ear. One-on-one duels in the style of Street Fighter, street brawls in the style of Streets of Rage, and a three-act Story mode where your choices decide the fate of the city.",
+        "Play as Dragon, the fighter who refused to lose, then as Harriet, who betrayed her side to save him. Guided by Cassius, a blind former champion, learn to concentrate: at the press of a key, the din of Babel fades away, and only the sounds that matter stay clear.",
+        "A dark and funny satire, 19 fighters, punchy dialogue. For adults and older teenagers."
+      ],
+      "precision_en": "",
+      "francais_seulement": true
     },
     {
       "id": "readfillsign",
@@ -84,7 +119,17 @@
         "Pour Windows, avec NVDA, au clavier ou à la souris. Libre, gratuit pour toujours, et respectueux de ta vie privée : aucun document ne quitte ton ordinateur."
       ],
       "avancement": "5",
-      "precision": "première version « Lire » : 12&nbsp;%"
+      "precision": "première version « Lire » : 12&nbsp;%",
+      "titre_en": "ReadFillSign",
+      "titre_court_en": "ReadFillSign",
+      "accroche_en": "Not magic, accessible!",
+      "description_en": [
+        "A PDF from the town hall, a scanned form, a badly built document: with ReadFillSign, you read them, fill them in and sign them yourself, independently.",
+        "Designed for and with blind and visually impaired people, ReadFillSign reads PDFs, Word files, EPUB books and even scanned documents. It finds the fields of a form and presents them as a list, places your signature from a simple photo, and can summarise a document or answer your questions with an artificial intelligence that stays on your computer.",
+        "For Windows, with NVDA, using the keyboard or the mouse. Open source, free forever, and respectful of your privacy: no document ever leaves your computer."
+      ],
+      "precision_en": "first version “Read”: 12&nbsp;%",
+      "francais_seulement": true
     },
     {
       "id": "tontons",
@@ -97,7 +142,16 @@
         "Les Tontons Joueurs rassemble plus de trente jeux de dés, de cartes, de lettres et de plateau, du Yams aux échecs en passant par la belote et les mots croisés. Chaque jeu s'apprend avec une partie guidée, et se joue entièrement au clavier avec NVDA, ou à l'écran pour les voyants."
       ],
       "avancement": "15",
-      "precision": ""
+      "precision": "",
+      "titre_en": "<span lang=\"fr\">Les Tontons Joueurs</span>",
+      "titre_court_en": "<span lang=\"fr\">Les Tontons Joueurs</span>",
+      "accroche_en": "Cards, dice and bad faith: the old uncles' game case.",
+      "description_en": [
+        "In the back room of <span lang=\"fr\">Chez Paulette</span>, three old hands are waiting for you around the green baize: <span lang=\"fr\">Gus la Rogne</span>, <span lang=\"fr\">Riton la Flambe</span> and <span lang=\"fr\">Léon la Manche</span>. Their case holds all the games of your childhood, and a well-aimed quip for every move.",
+        "<span lang=\"fr\">Les Tontons Joueurs</span> brings together more than thirty dice, card, word and board games, from Yahtzee to chess, by way of belote and crosswords. Each game is learned through a guided round, and is played entirely with the keyboard using NVDA, or on screen for sighted players."
+      ],
+      "precision_en": "",
+      "francais_seulement": true
     }
   ]
 }
