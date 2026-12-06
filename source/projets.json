@@ -11,6 +11,14 @@
   ],
   "nouveautes": [
     {
+      "date": "2026-12-06",
+      "titre": "Les Tontons Joueurs : avancement à 45 %",
+      "texte": "Dix-huit jeux sont déjà jouables, du Yams au Blackjack en passant par le Sudoku, les mots croisés et la Pétanque de comptoir, le jeu maison de Paulette. Avancement : 45 %.",
+      "lien": "projets.html#tontons",
+      "titre_en": "<span lang=\"fr\">Les Tontons Joueurs</span>: progress at 45%",
+      "texte_en": "Eighteen games are already playable, from Yams to Blackjack, including Sudoku, crosswords and Pétanque de comptoir, Paulette's house game. Progress: 45%."
+    },
+    {
       "date": "2026-12-03",
       "titre": "Nouveau projet : Les Tontons Joueurs",
       "texte": "Cartes, dés et mauvaise foi : plus de trente jeux de dés, de cartes, de lettres et de plateau, à jouer au clavier avec NVDA. Avancement : 15 %.",
@@ -141,7 +149,7 @@
         "Dans l'arrière-salle de Chez Paulette, trois vieux briscards vous attendent autour du tapis vert : Gus la Rogne, Riton la Flambe et Léon la Manche. Ils ont tous les jeux de votre enfance dans leur mallette, et une réplique bien sentie pour chaque coup.",
         "Les Tontons Joueurs rassemble plus de trente jeux de dés, de cartes, de lettres et de plateau, du Yams aux échecs en passant par la belote et les mots croisés. Chaque jeu s'apprend avec une partie guidée, et se joue entièrement au clavier avec NVDA, ou à l'écran pour les voyants."
       ],
-      "avancement": "15",
+      "avancement": "45",
       "precision": "",
       "titre_en": "<span lang=\"fr\">Les Tontons Joueurs</span>",
       "titre_court_en": "<span lang=\"fr\">Les Tontons Joueurs</span>",
